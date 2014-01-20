@@ -1,5 +1,3 @@
-# Todo list
-
 ## Twister-all
 1) Pre-compiled binaries for main systems 
 2) Make install packages (daemon+webkit) 
