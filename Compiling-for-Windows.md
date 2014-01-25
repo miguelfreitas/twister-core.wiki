@@ -18,9 +18,9 @@ Please help improving this page!
 
 4. Configure and install miniupnpc from Cygwin command line
 
-`make`
+ `make`
 
-`make install`
+ `make install`
 
 5. Download twister from github
 
