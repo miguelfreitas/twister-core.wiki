@@ -2,13 +2,15 @@ Please help improving this page!
 
 1. Install [http://cygwin.com/]cygwin(http://cygwin.com/)
 2. During setup the following packages must be selected:
-* autoconf
-* automake
-* libboost-devel
-* libdb4.8-devel
-* git
-* openssl-devel
-* (add here missing packages)
+ * autoconf
+ * automake
+ * libboost-devel
+ * libdb4.8-devel
+ * libtool
+ * gcc-g++
+ * git
+ * openssl-devel
+ * (add here missing packages)
 3. Download miniupnpc from [http://miniupnp.free.fr/files/download.php?file=miniupnpc-1.8.tar.gz](http://miniupnp.free.fr/files/download.php?file=miniupnpc-1.8.tar.gz)
 4. Configure and install miniupnpc from Cygwin command line
 `make`
