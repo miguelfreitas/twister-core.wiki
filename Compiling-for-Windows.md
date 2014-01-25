@@ -1,4 +1,4 @@
-Please help improving this page!
+**Please help improving this page!**
 
 1. Install cygwin from [http://cygwin.com/](http://cygwin.com/)
 
