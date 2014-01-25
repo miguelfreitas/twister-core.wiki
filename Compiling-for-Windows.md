@@ -1,6 +1,6 @@
 Please help improving this page!
 
-1. Install [http://cygwin.com/]cygwin(http://cygwin.com/)
+1. Install cygwin from [http://cygwin.com/](http://cygwin.com/)
 2. During setup the following packages must be selected:
  * autoconf
  * automake
