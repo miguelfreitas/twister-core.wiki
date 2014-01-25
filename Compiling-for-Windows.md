@@ -43,10 +43,13 @@
  `git clone https://github.com/miguelfreitas/twister-html.git html`
 
 
-Note: you may need to edit file `/usr/lib/libdb_cxx-4.8.la` to remove a wrong dependency (cygwin bug).
+## Notes ## 
+* You may need to edit file `/usr/lib/libdb_cxx-4.8.la` to remove a wrong dependency (cygwin bug).
 
-* Replace:
-`dependency_libs=' /usr/lib/libdb-4.8.la -lpthread /usr/lib/gcc/i686-pc-cygwin/4.5.3/libstdc++.la'`
+ * Replace: `dependency_libs=' /usr/lib/libdb-4.8.la -lpthread /usr/lib/gcc/i686-pc-cygwin/4.5.3/libstdc++.la'`
 
-* With:
-`dependency_libs=' /usr/lib/libdb-4.8.la -lpthread'`
+ * With: `dependency_libs=' /usr/lib/libdb-4.8.la -lpthread'`
+
+* The following dlls are needed in order to run twisterd.exe (the file is inside .libs directory):
+
+ cygboost_filesystem-mt-1_53.dll cygboost_system-mt-1_53.dll cygcrypto-1.0.0.dll  cygdb_cxx-4.8.dll  cygssl-1.0.0.dll  cygwin1.dll cygboost_program_options-mt-1_53.dll  cygboost_thread-mt-1_53.dll  cygdb-4.8.dll cyggcc_s-1.dll cygstdc++-6.dll cygz.dll
