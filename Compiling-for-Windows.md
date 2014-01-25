@@ -14,18 +14,24 @@ Please help improving this page!
  * (add here missing packages)
 3. Download miniupnpc from [http://miniupnp.free.fr/files/download.php?file=miniupnpc-1.8.tar.gz](http://miniupnp.free.fr/files/download.php?file=miniupnpc-1.8.tar.gz)
 4. Configure and install miniupnpc from Cygwin command line
+
 `make`
+
 `make install`
 5. Download twister from github
+
 `git clone https://github.com/miguelfreitas/twister-core.git`
 6. Compile twisterd
+
 `./bootstrap.sh`
+
 `make`
 7. Create .twister directory and download HTML UI
-cd ~
-mkdir .twister
-cd .twister
-git clone https://github.com/miguelfreitas/twister-html.git html
+`mkdir ~/.twister`
+
+`cd ~/.twister`
+
+`git clone https://github.com/miguelfreitas/twister-html.git html`
 
 
 note: you may need to edit file /usr/lib/libdb_cxx-4.8.la to remove a wrong dependency (cygwin bug)
