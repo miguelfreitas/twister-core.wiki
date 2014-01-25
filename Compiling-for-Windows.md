@@ -10,6 +10,7 @@ Please help improving this page!
  * gcc-g++
  * git
  * openssl-devel
+ * tar
  * (add here missing packages)
 3. Download miniupnpc from [http://miniupnp.free.fr/files/download.php?file=miniupnpc-1.8.tar.gz](http://miniupnp.free.fr/files/download.php?file=miniupnpc-1.8.tar.gz)
 4. Configure and install miniupnpc from Cygwin command line
