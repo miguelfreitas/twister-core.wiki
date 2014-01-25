@@ -24,21 +24,21 @@ Please help improving this page!
 
 5. Download twister from github
 
-`git clone https://github.com/miguelfreitas/twister-core.git`
+ `git clone https://github.com/miguelfreitas/twister-core.git`
 
 6. Compile twisterd
 
-`./bootstrap.sh`
+ `./bootstrap.sh`
 
-`make`
+ `make`
 
 7. Create .twister directory and download HTML UI
 
-`mkdir ~/.twister`
+ `mkdir ~/.twister`
 
-`cd ~/.twister`
+ `cd ~/.twister`
 
-`git clone https://github.com/miguelfreitas/twister-html.git html`
+ `git clone https://github.com/miguelfreitas/twister-html.git html`
 
 
 Note: you may need to edit file `/usr/lib/libdb_cxx-4.8.la` to remove a wrong dependency (cygwin bug).
