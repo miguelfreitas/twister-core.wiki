@@ -319,8 +319,12 @@ Note: Making vcvars32.bat work is a real pain in the a\*\*. It contains a lot of
 	> bootstrap.bat 
 	> bjam toolset=msvc-10.0 --build-type=complete stage
 
-This process takes some time. It produces lib files in c:\twister\twister-core\boost_1_37_0\stage\libs
+This process takes some time. It produces lib files in c:\twister\twister-core\boost_1_43_0\stage\libs.
 
-Note: TBD
+Note: If vcvars32.bat and/or bootstrap.bat fails, see the comment above on why this happens and how to fix it.
 
-(Patches and instructions on how to build berkeley db coming soon.)
+## Building Berkeley DB 4.8.30.NC ##
+
+Coming soon...
+
+(Patches also coming soon.)
