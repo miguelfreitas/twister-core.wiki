@@ -10,7 +10,7 @@ _Does it really work?_
 Not exactly. It builds and runs. You can open the GUI and start using it. It crashes after a while though. But this is just a matter of debugging it. From what I see, most of the problems are related to STL usage and MS specifics in this area.
 
 _Why don't you make it work?_  
-I don't have as much time to work on this as I would like. I would greatly appreciate if a younger C++ samurai would take a look at it and fix it. If not, I will probably fix it myself eventually.
+I don't have as much time to work on this as I would like. I would greatly appreciate if a younger C++ padawan would take a look at it and fix it. If not, I will probably fix it myself eventually.
 
 ## How to build twister with VS 2010 (VC 10) ##
 
