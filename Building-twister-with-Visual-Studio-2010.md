@@ -16,9 +16,9 @@ I don't have as much time to work on this as I would like. I would greatly appre
 
 1.) Download twister-core, put it into c:\twister\twister-core
 
-2.) Download openssl-1.0.1c, put it into c:\twister\twister-core\openssl-1.0.1c (see below on how to build it)
+2.) Download OpenSSL 1.0.1c, put it into c:\twister\twister-core\openssl-1.0.1c (see below on how to build it)
 
-3.) Download boost_1_43_0, put it into c:\twister\twister-core\boost_1_43_0 (see below on how to build it)
+3.) Download Boost 1.43.0, put it into c:\twister\twister-core\boost_1_43_0 (see below on how to build it)
 
 4.) Download Berkeley DB 4.8.30.NC, put it into c:\twister\twister-core\db-4.8.30.NC (see below on how to build it)
 
@@ -283,7 +283,7 @@ I don't have as much time to work on this as I would like. I would greatly appre
 
 23.) Hit F5 and keep your fingers crossed (this will take some time)
 
-## Building openssl-1.0.1c ##
+## Building OpenSSL 1.0.1c ##
 
 1.) Download and install ActivePerl (http://www.activestate.com/activeperl/downloads)
 
@@ -307,7 +307,7 @@ This produces exe and lib files in c:\twister\twister-core\openssl-1.0.1c\out32,
 
 Note: Making vcvars32.bat work is a real pain in the a\*\*. It contains a lot of statements containing environmental variables surrounded by quotes such as <tt>set "PATH=%WindowsSdkDir%bin\NETFX 4.0 Tools;%WindowsSdkDir%bin;%PATH%"</tt> and <tt>if exist "%VSINSTALLDIR%Team Tools\Performance Tools" set ...</tt>. The problem occurs when the value of one of these variables also contains quotes. If you get an error saying something like "\Microsoft\Microsoft was unexpected at this time", your best bet is to make sure that the value of the environmental var PATH does not contain any quotes. 
 
-## Building boost_1_43_0 ##
+## Building Boost 1.43.0 ##
 
 1.) Start Visual Studio Command Prompt 
 
