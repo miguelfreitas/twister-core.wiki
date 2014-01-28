@@ -296,7 +296,7 @@ I don't have as much time to work on this as I would like. I would greatly appre
 5.) Run the following commands:
 
 	> cd C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin
-	> vcvars32.bat (*)
+	> vcvars32.bat 
 	> cd c:\twister\twister-core\openssl-1.0.1c
 	> perl Configure VC-WIN32 --prefix="%OPENSSL%"
 	> "%NASM%"\nasmpath.bat
@@ -305,7 +305,7 @@ I don't have as much time to work on this as I would like. I would greatly appre
 
 This produces exe and lib files in c:\twister\twister-core\openssl-1.0.1c\out32, and header files in c:\twister\twister-core\openssl-1.0.1c\inc32.
 
-(\*) Making this batch work is a real pain in the a\*\*. It contains a lot of statements containing environmental variables surrounded by quotes such as <tt>set "PATH=%WindowsSdkDir%bin\NETFX 4.0 Tools;%WindowsSdkDir%bin;%PATH%"</tt> and <tt>if exist "%VSINSTALLDIR%Team Tools\Performance Tools" set ...</tt>. The problem occurs when the value of one of these variables also contains quotes. If you get an error saying something like "\Microsoft\Microsoft was unexpected at this time", your best bet is to make sure that the value of the environmental var PATH does not contain any quotes. Please don't shoot the messenger.
+Note: Making vcvars32.bat work is a real pain in the a\*\*. It contains a lot of statements containing environmental variables surrounded by quotes such as <tt>set "PATH=%WindowsSdkDir%bin\NETFX 4.0 Tools;%WindowsSdkDir%bin;%PATH%"</tt> and <tt>if exist "%VSINSTALLDIR%Team Tools\Performance Tools" set ...</tt>. The problem occurs when the value of one of these variables also contains quotes. If you get an error saying something like "\Microsoft\Microsoft was unexpected at this time", your best bet is to make sure that the value of the environmental var PATH does not contain any quotes. 
 
 ## Building boost_1_43_0 ##
 
@@ -314,13 +314,13 @@ This produces exe and lib files in c:\twister\twister-core\openssl-1.0.1c\out32,
 2.) Run the following commands: 
 
 	> cd C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin
-	> vcvars32.bat (*)
+	> vcvars32.bat 
 	> cd c:\twister\twister-core\boost_1_43_0
-	> bootstrap.bat (*)
+	> bootstrap.bat 
 	> bjam toolset=msvc-10.0 --build-type=complete stage
 
 This process takes some time. It produces lib files in c:\twister\twister-core\boost_1_37_0\stage\libs
 
-(\*) TBD
+Note: TBD
 
 (Patches and instructions on how to build berkeley db coming soon.)
