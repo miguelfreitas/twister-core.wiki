@@ -282,3 +282,5 @@ I don't have as much time to work on this as I would like. I would greatly appre
 22.) Copy libdb48d.dll from c:\twister\twister-core\db-4.8.30.NC\build_windows\Win32\Debug to c:\twister\twister-core\vcbuild\Debug
 
 23.) Hit F5 and keep your fingers crossed (this will take some time)
+
+(Patches, instructions on how to build openssl, berkeley db, and boost coming soon.)
