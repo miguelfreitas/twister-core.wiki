@@ -44,6 +44,8 @@
 
 
 ## Notes
+* windows users are reporting problems to bootstrap the network (no connections). Try to manually add peer from one of the following seeder (try both "add peer" and "add dns"): `seed.twister.net.co` `seed2.twister.net.co` `seed3.twister.net.co` `dnsseed.gombadi.com`
+
 * You may need to edit file `/usr/lib/libdb_cxx-4.8.la` to remove a wrong dependency (cygwin bug).
 
  * Replace: `dependency_libs=' /usr/lib/libdb-4.8.la -lpthread /usr/lib/gcc/i686-pc-cygwin/4.5.3/libstdc++.la'`
