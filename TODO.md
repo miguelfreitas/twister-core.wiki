@@ -10,8 +10,7 @@
 
 ## Twister-html
 1. Make pages for users profiles (not modal)
-2. Push multi-language support to master
-3. Make auto-update system (Maybe auto git pull?)
-4. Speed up 
-5. Customize interface
-6. Configure TOR from web interface
+2. Make auto-update system (Maybe auto git pull?)
+3. Speed up 
+4. Customize interface
+5. Configure TOR from web interface
