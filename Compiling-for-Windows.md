@@ -25,9 +25,9 @@
 
 5. Download twister from github
 
- `cd twister-core`
-
  `git clone https://github.com/miguelfreitas/twister-core.git`
+
+ `cd twister-core`
 
 6. Compile twisterd
 
