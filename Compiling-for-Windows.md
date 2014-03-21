@@ -10,6 +10,7 @@
  * libtool
  * gcc-g++
  * git
+ * make
  * openssl-devel
  * tar
  * (add here missing packages)
