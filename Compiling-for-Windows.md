@@ -57,7 +57,7 @@
 
  cygboost_filesystem-mt-1_53.dll cygboost_system-mt-1_53.dll cygcrypto-1.0.0.dll  cygdb_cxx-4.8.dll  cygssl-1.0.0.dll  cygwin1.dll cygboost_program_options-mt-1_53.dll  cygboost_thread-mt-1_53.dll  cygdb-4.8.dll cyggcc_s-1.dll cygstdc++-6.dll cygz.dll
 
-I can build in clean Win XP SP3 x86 with latest cygwin (with upper *note* /\), but i modify original cygwin headers and insert defines from win32 headers.
+@wrewolf can build in clean Win XP SP3 x86 with latest cygwin (with upper *note* /\), but modify original cygwin headers and insert defines from win32 headers.
 insert in file
 /usr/include/cygwin/in6.h
 lines from
