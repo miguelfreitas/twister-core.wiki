@@ -56,3 +56,44 @@
 * The following dlls are needed in order to run twisterd.exe (the file is inside .libs directory):
 
  cygboost_filesystem-mt-1_53.dll cygboost_system-mt-1_53.dll cygcrypto-1.0.0.dll  cygdb_cxx-4.8.dll  cygssl-1.0.0.dll  cygwin1.dll cygboost_program_options-mt-1_53.dll  cygboost_thread-mt-1_53.dll  cygdb-4.8.dll cyggcc_s-1.dll cygstdc++-6.dll cygz.dll
+
+I can build in clean Win XP SP3 x86 with latest cygwin (with upper *note* /\), but i modify original cygwin headers and insert defines from win32 headers.
+insert in file
+/usr/include/cygwin/in6.h
+lines from
+/usr/include/w32api/ws2ipdef.h
+
+```c++
+#define IPV6_HOPOPTS           1
+#define IPV6_HDRINCL           2
+#define IPV6_UNICAST_HOPS      4
+#define IPV6_MULTICAST_IF      9
+#define IPV6_MULTICAST_HOPS    10
+#define IPV6_MULTICAST_LOOP    11
+#define IPV6_ADD_MEMBERSHIP    12
+#define IPV6_JOIN_GROUP        IPV6_ADD_MEMBERSHIP
+#define IPV6_DROP_MEMBERSHIP   13
+#define IPV6_LEAVE_GROUP       IPV6_DROP_MEMBERSHIP
+#define IPV6_DONTFRAG          14
+#define IPV6_PKTINFO           19
+#define IPV6_HOPLIMIT          21
+#define IPV6_PROTECTION_LEVEL  23
+#define IPV6_RECVIF            24
+#define IPV6_RECVDSTADDR       25
+#define IPV6_CHECKSUM          26
+#define IPV6_V6ONLY            27
+#define IPV6_IFLIST            28
+#define IPV6_ADD_IFLIST        29
+#define IPV6_DEL_IFLIST        30
+#define IPV6_UNICAST_IF        31
+#define IPV6_RTHDR             32
+#define IPV6_RECVRTHDR         38
+#define IPV6_TCLASS            39
+#define IPV6_RECVTCLASS        40
+```
+
+And build without any modifycation sources
+```
+./bootstrap.sh
+make V=1
+```
