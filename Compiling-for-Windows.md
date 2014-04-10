@@ -45,9 +45,13 @@
 
 8. Now configure your username and password for the daemon:
 
- `./twisterd -daemon -rpcuser=user -rpcpassword=pwd -rpcallowip=127.0.0.1` 
+ `echo -e "rpcuser=user\nrpcpassword=pwd" > ~/.twister/twister.conf` 
 
-(If you receive an error message about "cygwin1.dll", add your cygwin path to the PATH environmental variable, eg. "C:\Cygwin64\bin".)
+ (NOTE: The username/password combo seems temporarily hardcoded. Also, if you receive an error message about "cygwin1.dll", add your cygwin path to the PATH environmental variable, eg. "C:\Cygwin64\bin".)
+
+9. Run the daemon:
+
+ `./twisterd -daemon -rpcuser=user -rpcpassword=pwd -rpcallowip=127.0.0.1`
 
 ## Notes
 * windows users are reporting problems to bootstrap the network (no connections). Try to manually add peer from one of the following seeder (try both "add peer" and "add dns"): `seed.twister.net.co` `seed2.twister.net.co` `seed3.twister.net.co` `dnsseed.gombadi.com`
