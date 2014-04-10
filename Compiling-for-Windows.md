@@ -45,7 +45,7 @@
 
 8. Now configure your username and password for the daemon:
 
-`./twisterd -daemon -rpcuser=user -rpcpassword=pwd -rpcallowip=127.0.0.1` 
+ `./twisterd -daemon -rpcuser=user -rpcpassword=pwd -rpcallowip=127.0.0.1` 
 
 (If you receive an error message about "cygwin1.dll", add your cygwin path to the PATH environmental variable, eg. "C:\Cygwin64\bin".)
 
