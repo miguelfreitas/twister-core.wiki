@@ -53,6 +53,8 @@
 
  `./twisterd -daemon -rpcuser=user -rpcpassword=pwd -rpcallowip=127.0.0.1`
 
+10. Open http://127.0.0.1:28332/index.html and use the user/pwd credentials.
+
 ## Notes
 * windows users are reporting problems to bootstrap the network (no connections). Try to manually add peer from one of the following seeder (try both "add peer" and "add dns"): `seed.twister.net.co` `seed2.twister.net.co` `seed3.twister.net.co` `dnsseed.gombadi.com`
 
