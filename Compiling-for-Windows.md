@@ -15,27 +15,19 @@
  * tar
  * (add here missing packages)
 
-3. Download miniupnpc from [http://miniupnp.free.fr/files/download.php?file=miniupnpc-1.9.tar.gz](http://miniupnp.free.fr/files/download.php?file=miniupnpc-1.9.tar.gz)
-
-4. Configure and install miniupnpc from Cygwin command line
-
- `make`
-
- `make install`
-
-5. Download twister from github
+3. Download twister from github
 
  `git clone https://github.com/miguelfreitas/twister-core.git`
 
  `cd twister-core`
 
-6. Compile twisterd
+4. Compile twisterd
 
  `./bootstrap.sh`
 
  `make`
 
-7. Create .twister directory and download HTML UI
+5. Create .twister directory and download HTML UI
 
  `mkdir ~/.twister`
 
@@ -43,17 +35,17 @@
 
  `git clone https://github.com/miguelfreitas/twister-html.git html`
 
-8. Now configure your username and password for the daemon:
+6. Now configure your username and password for the daemon:
 
  `echo -e "rpcuser=user\nrpcpassword=pwd" > ~/.twister/twister.conf` 
 
  (NOTE: The username/password combo seems temporarily hardcoded. Also, if you receive an error message about "cygwin1.dll", add your cygwin path to the PATH environmental variable, eg. "C:\Cygwin64\bin".)
 
-9. Run the daemon:
+7. Run the daemon:
 
  `./twisterd -daemon -rpcuser=user -rpcpassword=pwd -rpcallowip=127.0.0.1`
 
-10. Open http://127.0.0.1:28332/index.html and use the user/pwd credentials.
+8. Open http://127.0.0.1:28332/index.html and use the user/pwd credentials.
 
 ## Notes
 * windows users are reporting problems to bootstrap the network (no connections). Try to manually add peer from one of the following seeder (try both "add peer" and "add dns"): `seed.twister.net.co` `seed2.twister.net.co` `seed3.twister.net.co` `dnsseed.gombadi.com`
