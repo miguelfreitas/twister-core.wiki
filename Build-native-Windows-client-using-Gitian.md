@@ -26,9 +26,9 @@ For more information on the building process refer to <a href="https://github.co
 ### Create your Gitian build without VirtualBox (Ubuntu required)
 
 For the most up-to-date instructions see:
-[https://github.com/miguelfreitas/twister-core/tree/master/contrib/gitian-descriptors]
+[[https://github.com/miguelfreitas/twister-core/tree/master/contrib/gitian-descriptors]]
 and
-[https://github.com/miguelfreitas/twister-core/blob/master/doc/release-process.md]
+[[https://github.com/miguelfreitas/twister-core/blob/master/doc/release-process.md]]
 
 You need the right hardware: you need a 64-bit-capable CPU with hardware virtualization support (Intel VT-x or AMD-V). Not all modern CPUs support hardware virtualization.
 
