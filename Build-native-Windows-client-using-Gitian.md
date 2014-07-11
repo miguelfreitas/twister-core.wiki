@@ -3,6 +3,8 @@
 
 A pre-configured VirtualBox <a href="https://gitian.org/" title="Gitian">Gitian</a> image based on Ubuntu 12.04 LTS x86_64 + gitian + twister sources is now available for download (3.2 GB file):
 
+<a href="https://mega.co.nz/#!TMFWRLhI!WVuDMn58mZgD6EdkqWeKYmB2LfkFAWgnhayKv-VSIjw" title="ubuntu_12.04_amd64_gitian_twister.ova">ubuntu_12.04_amd64_gitian_twister.ova (download from Mega)</a>
+
 <a href="http://mab.to/0j3LkpPxT" title="ubuntu_12.04_amd64_gitian_twister.ova">ubuntu_12.04_amd64_gitian_twister.ova (download from My Air Bridge)</a>
 
 <a href="https://www.dropbox.com/s/kqxfyyvts9yzvva/ubuntu_12.04_amd64_gitian_twister.ova" title="ubuntu_12.04_amd64_gitian_twister.ova">ubuntu_12.04_amd64_gitian_twister.ova (download from Dropbox)</a>
