@@ -5,8 +5,6 @@ A pre-configured VirtualBox <a href="https://gitian.org/" title="Gitian">Gitian<
 
 <a href="https://mega.co.nz/#!TMFWRLhI!WVuDMn58mZgD6EdkqWeKYmB2LfkFAWgnhayKv-VSIjw" title="ubuntu_12.04_amd64_gitian_twister.ova">ubuntu_12.04_amd64_gitian_twister.ova (download from Mega)</a>
 
-<a href="http://mab.to/0j3LkpPxT" title="ubuntu_12.04_amd64_gitian_twister.ova">ubuntu_12.04_amd64_gitian_twister.ova (download from My Air Bridge)</a>
-
 <a href="https://www.dropbox.com/s/kqxfyyvts9yzvva/ubuntu_12.04_amd64_gitian_twister.ova" title="ubuntu_12.04_amd64_gitian_twister.ova">ubuntu_12.04_amd64_gitian_twister.ova (download from Dropbox)</a>
 
 <a href="https://drive.google.com/file/d/0BziKIN0Q3QEmRlRZZVNpODJIaWs/edit?usp=sharing" title="ubuntu_12.04_amd64_gitian_twister.ova">ubuntu_12.04_amd64_gitian_twister.ova (download from Google Drive)</a>
