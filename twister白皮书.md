@@ -163,7 +163,7 @@ j‘的第k’条帖子。
 帖子在两层网络覆盖层中同步共享：（1）作为DHT网络中的存储内容，可能只存在较短时间；（2）从属于某种
 BT网络的类似文件的存档。当创建一个新帖子的时候，客户端软件必须发送两个PUT请求到以下地址：
 
-ID<sub>UserPost_jk</sub> = H ([Username<sub>j</sub>,"swarm","single"])， 和
+ID<sub>UserPost_jk</sub> = H ([Username<sub>j</sub>,"post"+k,"single"])， 和
 
 ID<sub>swarm_j</sub> = H ([Username<sub>j</sub>,"swarm","single"])。
 
