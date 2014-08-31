@@ -71,6 +71,8 @@ Clone the twister-core source from Github.
 
     $ LD_LIBRARY_PATH=/home/XXX/twister/deps/lib/ /home/XXX/twister/twister-core/twisterd -daemon -rpcuser=user -rpcpassword=pwd -rpcallowip=127.0.0.1
 
+Then open browser and goto http://127.0.0.1:28332/ ,enter "user" and "pwd" as the login username and password.
+
 ###References:###
 
  * https://gist.github.com/janx/10465121
