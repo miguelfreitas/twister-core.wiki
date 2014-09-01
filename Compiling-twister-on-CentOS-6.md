@@ -56,10 +56,11 @@ Clone the twister-core source from Github.
 
     $ cd ~/twister
     $ git clone https://github.com/miguelfreitas/twister-core.git
-    $ ./bootstrap.sh 
-        --with-openssl=/home/XXX/twister/deps/ \
-        --with-libdb=/home/XXX/twister/deps/ \
-        --with-boost=/home/XXX/twister/deps/
+    $ cd twister-core
+    $ ./bootstrap.sh \
+        --with-openssl=/home/XXX/twister/deps \
+        --with-libdb=/home/XXX/twister/deps \
+        --with-boost=/home/XXX/twister/deps
     $ make
 
 ##Then the web part##
