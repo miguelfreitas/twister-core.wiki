@@ -38,7 +38,6 @@
 
 # Chinese
 * @**bbc_zhongwen** BBC Chinese [新闻主页, http://bbcchinese.com/]
-* @**twittertop** 中文推特精华 [https://twitter.com/wenyunchao/lists/recommend ，由“翻墙后看什么”（ http://fanqianghou.com/ ）建立维护。]
 * @**reuterscn** Reuters 路透中文 [http://cn.reuters.com/]
 * @**voa_cn** 美国之音中文网 [http://voachinese.com/]
 * @**newscn** 喧哗社 [信息的自由流动是辟谣的最佳方式]
