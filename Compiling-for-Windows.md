@@ -1,4 +1,4 @@
-**Please help improving this page!**
+**Prefer [native mingw instructions](https://github.com/miguelfreitas/twister-core/wiki/Build-native-Windows-client-using-Gitian), cygwin builds are known to have issues.**
 
 1. Install cygwin from [http://cygwin.com/](http://cygwin.com/)
 
