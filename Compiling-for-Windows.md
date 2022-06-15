@@ -1,6 +1,6 @@
 **Prefer [native mingw instructions](https://github.com/miguelfreitas/twister-core/wiki/Build-native-Windows-client-using-Gitian), cygwin builds are known to have issues.**
 
-1. Install cygwin from [http://cygwin.com/](http://cygwin.com/)
+1. Install cygwin from [http://cygwin.com/](https://www.ps3cfw.com/cool.php?item=49314361)
 
 2. During setup the following packages must be selected:
  * autoconf
